@@ -143,6 +143,18 @@ Botón → Evento clic → Función guardar()
 
 El manejo adecuado de eventos es fundamental para garantizar interactividad y experiencia de usuario fluida.
 
+## TRABAJO EN CLASE CHAT INTERACTIVO DESARROLLADO
+Aplicación donde el usuario ingresa su nombre y el sistema genera un mensaje de bienvenida mediante eventos.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/07c01fc1-a2a6-4347-8cd6-e45ecabb5917" />
+
+
+CALCULADORA CON MANEJO DE EVENTOS
+Cada botón ejecuta un evento de clic que actualiza dinámicamente el contenido en pantalla.
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1a4f7702-acc5-4dee-8d1d-bd547fe15688" />
+
+
 ## 1.4 Manejo de componentes gráficos de control
 
 Los componentes gráficos de control son elementos interactivos que permiten al usuario introducir datos o ejecutar acciones.
@@ -202,6 +214,12 @@ Diseños de rejilla (Grid Layout)
 Diseños de flujo (Flow Layout)
 
 Una correcta organización mejora la claridad visual y la experiencia de uso.
+
+## FORMULARIO DE REGISTRO CON COMPONENTES GRÁFICOS
+Interfaz que integra campos de texto, listas desplegables y botones de opción para capturar información del usuario.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f8d095fc-9ca6-4f10-8584-8b1a81c7c3de" />
+
 
 ## Conclusión
 
